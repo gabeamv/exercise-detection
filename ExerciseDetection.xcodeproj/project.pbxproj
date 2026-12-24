@@ -1,0 +1,502 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		8DE99B537D724F3518F54DCB /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E3CA4B07F634DEB1DA13F8B /* AppDelegate.swift */; };
+		E92EFEC28711D343228526BF /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02DEEFE79FFCCC11192C64D9 /* SceneDelegate.swift */; };
+		3342C879FAF9AA486B65D844 /* WorkoutViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F760ECE9466205B8D6D008E /* WorkoutViewController.swift */; };
+		6C884D16087FDA27A8B27933 /* FramePreprocessor.mm in Sources */ = {isa = PBXBuildFile; fileRef = 4B363A1F5B81CC7D1D2BA721 /* FramePreprocessor.mm */; };
+		9A6D8CCADFC290A698DDF3B1 /* OpenCVCamera.mm in Sources */ = {isa = PBXBuildFile; fileRef = 240047029AF129522112AE20 /* OpenCVCamera.mm */; };
+		50CB66BDE363B7D515651769 /* Movement.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0E1AD01837BB4D421383150 /* Movement.swift */; };
+		662E398995CBD27406A80DEC /* MovementClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E33EBAF5C2CFEF0A33D3576 /* MovementClassifier.swift */; };
+		38B08D06E3E18E9A212097D2 /* MovementDetector.swift in Sources */ = {isa = PBXBuildFile; fileRef = D856F647985958FE67866234 /* MovementDetector.swift */; };
+		79911196582A1327FE19642D /* MovementTracker.swift in Sources */ = {isa = PBXBuildFile; fileRef = F907A620A7D1635D897A9089 /* MovementTracker.swift */; };
+		00778C9A2BA1175A2A337548 /* Pose.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DA99BED8AB66479A4CB84B9 /* Pose.swift */; };
+		450154732E068A62180F4040 /* PoseEstimator.swift in Sources */ = {isa = PBXBuildFile; fileRef = E67B83ED40B3A11A9C953747 /* PoseEstimator.swift */; };
+		5C39F758CCCBD1F8CF5CD9DC /* PoseFeatures.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E8D167620D42E51279ADECB /* PoseFeatures.swift */; };
+		CBC7DBF87CA6E150D7B4950E /* pose_landmarker_lite.task in Resources */ = {isa = PBXBuildFile; fileRef = 1E61A558243ABFA1E7EA269E /* pose_landmarker_lite.task */; };
+		9A70FD10E4FB2221CC6A6F96 /* DetectionOverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10195267083194978AE1BAFA /* DetectionOverlayView.swift */; };
+		473302B382BED66286E27EF7 /* WorkoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2758A5EFDAEC8A6B5DD2F41 /* WorkoutView.swift */; };
+		37098FCCA1EF56C972AD66C9 /* MovementTrackerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F68B56A640F30F23F24B0E2 /* MovementTrackerTests.swift */; };
+		3BFC58379CA1A21324D02B50 /* SyntheticBody.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6B1BB307753FF1E0BF717EC /* SyntheticBody.swift */; };
+		631FDA181921083DED6C194C /* MediaPipeTasksVision in Frameworks */ = {isa = PBXBuildFile; productRef = 9850380EE94B97A65F71FE9F /* MediaPipeTasksVision */; };
+		AE1D8A584E63607C92F54D42 /* OpenCV-NoDNN in Frameworks */ = {isa = PBXBuildFile; productRef = 79D3B2A7447872B3DDD14600 /* OpenCV-NoDNN */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		431387EB7262E1CFC79B125E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4DC844ABCCFC0D132D087C1C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B9ECE18C950AFBFA6B0FDBFA;
+			remoteInfo = ExerciseDetection;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		4E3CA4B07F634DEB1DA13F8B /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		ED3CC303012B5D8C6B6F4D79 /* ExerciseDetection-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "ExerciseDetection-Bridging-Header.h"; sourceTree = "<group>"; };
+		02DEEFE79FFCCC11192C64D9 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		1F760ECE9466205B8D6D008E /* WorkoutViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutViewController.swift; sourceTree = "<group>"; };
+		87C6C2AED2D57F709AC7E134 /* FramePreprocessor.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = FramePreprocessor.h; sourceTree = "<group>"; };
+		4B363A1F5B81CC7D1D2BA721 /* FramePreprocessor.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = FramePreprocessor.mm; sourceTree = "<group>"; };
+		F6FFE9582254DEE7DAF68919 /* OpenCVCamera.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = OpenCVCamera.h; sourceTree = "<group>"; };
+		240047029AF129522112AE20 /* OpenCVCamera.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = OpenCVCamera.mm; sourceTree = "<group>"; };
+		E0E1AD01837BB4D421383150 /* Movement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Movement.swift; sourceTree = "<group>"; };
+		5E33EBAF5C2CFEF0A33D3576 /* MovementClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovementClassifier.swift; sourceTree = "<group>"; };
+		D856F647985958FE67866234 /* MovementDetector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovementDetector.swift; sourceTree = "<group>"; };
+		F907A620A7D1635D897A9089 /* MovementTracker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovementTracker.swift; sourceTree = "<group>"; };
+		5DA99BED8AB66479A4CB84B9 /* Pose.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pose.swift; sourceTree = "<group>"; };
+		E67B83ED40B3A11A9C953747 /* PoseEstimator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoseEstimator.swift; sourceTree = "<group>"; };
+		9E8D167620D42E51279ADECB /* PoseFeatures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PoseFeatures.swift; sourceTree = "<group>"; };
+		1E61A558243ABFA1E7EA269E /* pose_landmarker_lite.task */ = {isa = PBXFileReference; lastKnownFileType = file; path = pose_landmarker_lite.task; sourceTree = "<group>"; };
+		10195267083194978AE1BAFA /* DetectionOverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetectionOverlayView.swift; sourceTree = "<group>"; };
+		B2758A5EFDAEC8A6B5DD2F41 /* WorkoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkoutView.swift; sourceTree = "<group>"; };
+		2F68B56A640F30F23F24B0E2 /* MovementTrackerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovementTrackerTests.swift; sourceTree = "<group>"; };
+		C6B1BB307753FF1E0BF717EC /* SyntheticBody.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyntheticBody.swift; sourceTree = "<group>"; };
+		D2A57DC1D883FD21FB995169 /* ExerciseDetection.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ExerciseDetection.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0DB9774B86AA5A219A0939CD /* ExerciseDetectionTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ExerciseDetectionTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8F51EF3B9040A527832BEBBA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				631FDA181921083DED6C194C /* MediaPipeTasksVision in Frameworks */,
+				AE1D8A584E63607C92F54D42 /* OpenCV-NoDNN in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		36755642B11D2FC852A80ACA /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4E3CA4B07F634DEB1DA13F8B /* AppDelegate.swift */,
+				ED3CC303012B5D8C6B6F4D79 /* ExerciseDetection-Bridging-Header.h */,
+				02DEEFE79FFCCC11192C64D9 /* SceneDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A809212C80CFC542B2020369 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				1F760ECE9466205B8D6D008E /* WorkoutViewController.swift */,
+			);
+			path = Controllers;
+			sourceTree = "<group>";
+		};
+		BB54FFEF3FB78C64FCB86C60 /* Capture */ = {
+			isa = PBXGroup;
+			children = (
+				87C6C2AED2D57F709AC7E134 /* FramePreprocessor.h */,
+				4B363A1F5B81CC7D1D2BA721 /* FramePreprocessor.mm */,
+				F6FFE9582254DEE7DAF68919 /* OpenCVCamera.h */,
+				240047029AF129522112AE20 /* OpenCVCamera.mm */,
+			);
+			path = Capture;
+			sourceTree = "<group>";
+		};
+		CDCC53FA58EF503F1B7C0365 /* Movement */ = {
+			isa = PBXGroup;
+			children = (
+				E0E1AD01837BB4D421383150 /* Movement.swift */,
+				5E33EBAF5C2CFEF0A33D3576 /* MovementClassifier.swift */,
+				D856F647985958FE67866234 /* MovementDetector.swift */,
+				F907A620A7D1635D897A9089 /* MovementTracker.swift */,
+			);
+			path = Movement;
+			sourceTree = "<group>";
+		};
+		9AC4BF7D3F899099DC420EE2 /* Pose */ = {
+			isa = PBXGroup;
+			children = (
+				5DA99BED8AB66479A4CB84B9 /* Pose.swift */,
+				E67B83ED40B3A11A9C953747 /* PoseEstimator.swift */,
+				9E8D167620D42E51279ADECB /* PoseFeatures.swift */,
+			);
+			path = Pose;
+			sourceTree = "<group>";
+		};
+		B7D9A8B5C34497683F5EEFCE /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BB54FFEF3FB78C64FCB86C60 /* Capture */,
+				CDCC53FA58EF503F1B7C0365 /* Movement */,
+				9AC4BF7D3F899099DC420EE2 /* Pose */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		EE8AB013230DCEAAAE34FF85 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1E61A558243ABFA1E7EA269E /* pose_landmarker_lite.task */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		C7A71052F047699A30A558F6 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				10195267083194978AE1BAFA /* DetectionOverlayView.swift */,
+				B2758A5EFDAEC8A6B5DD2F41 /* WorkoutView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		33480C8DEEC35756D33B9B23 /* ExerciseDetection */ = {
+			isa = PBXGroup;
+			children = (
+				36755642B11D2FC852A80ACA /* App */,
+				A809212C80CFC542B2020369 /* Controllers */,
+				B7D9A8B5C34497683F5EEFCE /* Models */,
+				EE8AB013230DCEAAAE34FF85 /* Resources */,
+				C7A71052F047699A30A558F6 /* Views */,
+			);
+			path = ExerciseDetection;
+			sourceTree = "<group>";
+		};
+		D2AD521A66333466E4AF3E9E /* ExerciseDetectionTests */ = {
+			isa = PBXGroup;
+			children = (
+				2F68B56A640F30F23F24B0E2 /* MovementTrackerTests.swift */,
+				C6B1BB307753FF1E0BF717EC /* SyntheticBody.swift */,
+			);
+			path = ExerciseDetectionTests;
+			sourceTree = "<group>";
+		};
+		068F80C7519D0528FB08E821 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D2A57DC1D883FD21FB995169 /* ExerciseDetection.app */,
+				0DB9774B86AA5A219A0939CD /* ExerciseDetectionTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		63A9F0EA7BB98050796B649E = {
+			isa = PBXGroup;
+			children = (
+				33480C8DEEC35756D33B9B23 /* ExerciseDetection */,
+				D2AD521A66333466E4AF3E9E /* ExerciseDetectionTests */,
+				068F80C7519D0528FB08E821 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B9ECE18C950AFBFA6B0FDBFA /* ExerciseDetection */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1BC6BF66902A751AC8EC7A9F;
+			buildPhases = (
+				25D902C24283AB8CFBAC54DF /* Sources */,
+				8F51EF3B9040A527832BEBBA /* Frameworks */,
+				9B207167E5381C47682C6B4F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ExerciseDetection;
+			packageProductDependencies = (
+				9850380EE94B97A65F71FE9F /* MediaPipeTasksVision */,
+				79D3B2A7447872B3DDD14600 /* OpenCV-NoDNN */,
+			);
+			productName = ExerciseDetection;
+			productReference = D2A57DC1D883FD21FB995169 /* ExerciseDetection.app */;
+			productType = "com.apple.product-type.application";
+		};
+		DF1F3EDB9115ACB0A1E04209 /* ExerciseDetectionTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FC9EBD134AF96DF21F4B2E3C;
+			buildPhases = (
+				343F66B66EB351D6B68EA99F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2254342BECCEAFBD04538E0A /* PBXTargetDependency */,
+			);
+			name = ExerciseDetectionTests;
+			productName = ExerciseDetectionTests;
+			productReference = 0DB9774B86AA5A219A0939CD /* ExerciseDetectionTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4DC844ABCCFC0D132D087C1C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				TargetAttributes = {
+					DF1F3EDB9115ACB0A1E04209 = {
+						TestTargetID = B9ECE18C950AFBFA6B0FDBFA;
+					};
+				};
+			};
+			buildConfigurationList = 1C0E4C714B9F72D584DE8B5A;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 63A9F0EA7BB98050796B649E;
+			packageReferences = (
+				0A07C881695729985BFD4368 /* XCRemoteSwiftPackageReference "mediapipe" */,
+				F0A8C54B1E05D0F3767FC048 /* XCRemoteSwiftPackageReference "opencv-spm" */,
+			);
+			productRefGroup = 068F80C7519D0528FB08E821 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B9ECE18C950AFBFA6B0FDBFA /* ExerciseDetection */,
+				DF1F3EDB9115ACB0A1E04209 /* ExerciseDetectionTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9B207167E5381C47682C6B4F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CBC7DBF87CA6E150D7B4950E /* pose_landmarker_lite.task in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		25D902C24283AB8CFBAC54DF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8DE99B537D724F3518F54DCB /* AppDelegate.swift in Sources */,
+				E92EFEC28711D343228526BF /* SceneDelegate.swift in Sources */,
+				3342C879FAF9AA486B65D844 /* WorkoutViewController.swift in Sources */,
+				6C884D16087FDA27A8B27933 /* FramePreprocessor.mm in Sources */,
+				9A6D8CCADFC290A698DDF3B1 /* OpenCVCamera.mm in Sources */,
+				50CB66BDE363B7D515651769 /* Movement.swift in Sources */,
+				662E398995CBD27406A80DEC /* MovementClassifier.swift in Sources */,
+				38B08D06E3E18E9A212097D2 /* MovementDetector.swift in Sources */,
+				79911196582A1327FE19642D /* MovementTracker.swift in Sources */,
+				00778C9A2BA1175A2A337548 /* Pose.swift in Sources */,
+				450154732E068A62180F4040 /* PoseEstimator.swift in Sources */,
+				5C39F758CCCBD1F8CF5CD9DC /* PoseFeatures.swift in Sources */,
+				9A70FD10E4FB2221CC6A6F96 /* DetectionOverlayView.swift in Sources */,
+				473302B382BED66286E27EF7 /* WorkoutView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		343F66B66EB351D6B68EA99F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				37098FCCA1EF56C972AD66C9 /* MovementTrackerTests.swift in Sources */,
+				3BFC58379CA1A21324D02B50 /* SyntheticBody.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2254342BECCEAFBD04538E0A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B9ECE18C950AFBFA6B0FDBFA /* ExerciseDetection */;
+			targetProxy = 431387EB7262E1CFC79B125E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F5AAE70FBC8B358D345B9A12 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		E1D3F11F110899178157E674 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D8659F7E6A1D5A7796C00E2F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Exercise Detection";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera is used to detect your workout movements. Video stays on this device.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gabeamv.ExerciseDetection;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = "ExerciseDetection/App/ExerciseDetection-Bridging-Header.h";
+			};
+			name = Debug;
+		};
+		F36C87AE5B0F5F82C3A0396C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Exercise Detection";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera is used to detect your workout movements. Video stays on this device.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gabeamv.ExerciseDetection;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = "ExerciseDetection/App/ExerciseDetection-Bridging-Header.h";
+			};
+			name = Release;
+		};
+		2D2FB66E670942C47FF2450E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gabeamv.ExerciseDetectionTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ExerciseDetection.app/ExerciseDetection";
+			};
+			name = Debug;
+		};
+		A3824EF09503F72B15A65F7C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gabeamv.ExerciseDetectionTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ExerciseDetection.app/ExerciseDetection";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1C0E4C714B9F72D584DE8B5A = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5AAE70FBC8B358D345B9A12 /* Debug */,
+				E1D3F11F110899178157E674 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1BC6BF66902A751AC8EC7A9F = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8659F7E6A1D5A7796C00E2F /* Debug */,
+				F36C87AE5B0F5F82C3A0396C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FC9EBD134AF96DF21F4B2E3C = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2D2FB66E670942C47FF2450E /* Debug */,
+				A3824EF09503F72B15A65F7C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		0A07C881695729985BFD4368 /* XCRemoteSwiftPackageReference "mediapipe" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google-ai-edge/mediapipe.git";
+			requirement = {
+				kind = exactVersion;
+				version = 1.5.0;
+			};
+		};
+		F0A8C54B1E05D0F3767FC048 /* XCRemoteSwiftPackageReference "opencv-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/yeatse/opencv-spm.git";
+			requirement = {
+				kind = exactVersion;
+				version = 5.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9850380EE94B97A65F71FE9F /* MediaPipeTasksVision */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 0A07C881695729985BFD4368 /* XCRemoteSwiftPackageReference "mediapipe" */;
+			productName = "MediaPipeTasksVision";
+		};
+		79D3B2A7447872B3DDD14600 /* OpenCV-NoDNN */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F0A8C54B1E05D0F3767FC048 /* XCRemoteSwiftPackageReference "opencv-spm" */;
+			productName = "OpenCV-NoDNN";
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 4DC844ABCCFC0D132D087C1C /* Project object */;
+}
