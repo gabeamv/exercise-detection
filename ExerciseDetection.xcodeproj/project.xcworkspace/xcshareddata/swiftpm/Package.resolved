@@ -1,0 +1,24 @@
+{
+  "originHash" : "13486dd8eb806d26c9616628dff69bc23ba45eac6f09ba9bdc1f116c3b7f2bee",
+  "pins" : [
+    {
+      "identity" : "mediapipe",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/google-ai-edge/mediapipe.git",
+      "state" : {
+        "revision" : "e8d09278e6b868635011a1c95f2863772be20606",
+        "version" : "1.5.0"
+      }
+    },
+    {
+      "identity" : "opencv-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/yeatse/opencv-spm.git",
+      "state" : {
+        "revision" : "518c2526424b7d4bb4a119161c67c8ab90835f0a",
+        "version" : "5.1.0"
+      }
+    }
+  ],
+  "version" : 3
+}
