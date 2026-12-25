@@ -3,7 +3,7 @@ iOS mobile app to detect exercise movements.
 
 The app shows the live camera. While you do a movement that it knows, it draws a box around you with the movement's name and a confidence score.
 
-It recognizes squats, lunges, push-ups, bicep curls, shoulder presses and jumping jacks.
+It recognizes squats, lunges, push-ups, bicep curls, shoulder presses, jumping jacks, kettlebell swings and pull-ups. It sees your body but not equipment, so a swing without a kettlebell counts too.
 
 ## Run it
 

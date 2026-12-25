@@ -41,6 +41,10 @@ struct Pose {
         worldLandmarks[joint.rawValue].position
     }
 
+    func image(_ joint: Joint) -> SIMD3<Float> {
+        imageLandmarks[joint.rawValue].position
+    }
+
     func visibility(_ joint: Joint) -> Float {
         imageLandmarks[joint.rawValue].visibility
     }

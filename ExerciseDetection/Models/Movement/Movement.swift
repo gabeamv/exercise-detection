@@ -8,6 +8,8 @@ enum Movement: String, CaseIterable {
     case bicepCurl = "Bicep curl"
     case shoulderPress = "Shoulder press"
     case jumpingJack = "Jumping jack"
+    case kettlebellSwing = "Kettlebell swing"
+    case pullUp = "Pull-up"
 
     var label: String { rawValue }
 }

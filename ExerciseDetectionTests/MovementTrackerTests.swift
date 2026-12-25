@@ -42,10 +42,16 @@ final class MovementTrackerTests: XCTestCase {
     func testDetectsOneArmCurl() { assertDetects(.bicepCurl, in: Motions.oneArmCurl) }
     func testDetectsShoulderPress() { assertDetects(.shoulderPress, in: Motions.shoulderPress) }
     func testDetectsJumpingJack() { assertDetects(.jumpingJack, in: Motions.jumpingJack, secondsEach: 1) }
+    func testDetectsKettlebellSwing() { assertDetects(.kettlebellSwing, in: Motions.kettlebellSwing, secondsEach: 1.5) }
+    func testDetectsDeepKettlebellSwing() { assertDetects(.kettlebellSwing, in: Motions.deepKettlebellSwing, secondsEach: 1.5) }
+    func testDetectsPullUp() { assertDetects(.pullUp, in: Motions.pullUp) }
+    func testDetectsSlowPullUp() { assertDetects(.pullUp, in: Motions.pullUp, secondsEach: 4) }
+    func testDetectsSlowShoulderPress() { assertDetects(.shoulderPress, in: Motions.shoulderPress, secondsEach: 4) }
+    func testDetectsSquatWithArmsForward() { assertDetects(.squat, in: Motions.armsForwardSquat) }
     func testDetectsSlowSquat() { assertDetects(.squat, in: Motions.squat, secondsEach: 4) }
 
     func testIgnoresOtherMotion() {
-        for motion in [Motions.standing, Motions.armRaise, Motions.highKnees] {
+        for motion in [Motions.standing, Motions.armRaise, Motions.highKnees, Motions.deadlift, Motions.hang] {
             XCTAssertTrue(play(motion).allSatisfy { $0 == nil })
         }
     }

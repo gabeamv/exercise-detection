@@ -29,6 +29,10 @@ struct PoseFeatures {
     let torsoTilt: Float
     /// Angle between the legs.
     let legSpread: Float
+    /// Heights in the frame, from 0 at the top to 1 at the bottom. The angles above do not change
+    /// when the whole body moves, but these do.
+    let shoulderFrameHeight: Float
+    let wristFrameHeight: Float
     /// Mean visibility of the arm and leg joints on the side that the camera sees best.
     let armVisibility: Float
     let legVisibility: Float
@@ -78,6 +82,8 @@ struct PoseFeatures {
         )
         torsoTilt = angle(shoulders - hips, -down)
         legSpread = angle(direction(.leftHip, .leftAnkle), direction(.rightHip, .rightAnkle))
+        shoulderFrameHeight = (pose.image(.leftShoulder).y + pose.image(.rightShoulder).y) / 2
+        wristFrameHeight = (pose.image(.leftWrist).y + pose.image(.rightWrist).y) / 2
         armVisibility = visibility(
             [.leftShoulder, .leftElbow, .leftWrist], [.rightShoulder, .rightElbow, .rightWrist]
         )
